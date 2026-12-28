@@ -19,7 +19,7 @@ These repositories are private for now, so they have no links.
 
 <table>
   <tr>
-    <td width="50" valign="top"><img src="assets/icon-clonesome.svg" width="48" alt=""></td>
+    <td width="76" valign="top"><img src="assets/icon-clonesome.svg" width="48" alt=""></td>
     <td>
       <b>Clonesome</b><br>
       <code>Rust</code> <code>iroh</code> <code>redb</code> <code>GPUI</code><br><br>
