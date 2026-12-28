@@ -1,0 +1,41 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 18 * * *" # 01:17 in Vietnam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the weekly, changes, and focus cards
+        run: python3 scripts/update_stats.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }} # fine-grained, read-only: Contents of the listed projects
+      - name: Draw the streak card, light
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          path: assets/streak-light.svg
+          options: user=kyro2606&card_width=400&card_height=220&border_radius=10&disable_animations=true&timezone=Asia/Ho_Chi_Minh&background=ffffff&border=d1d9e0&stroke=d1d9e0&ring=257de0&fire=f47230&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=1f2328&dates=59636e
+      - name: Draw the streak card, dark
+        uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          path: assets/streak-dark.svg
+          options: user=kyro2606&card_width=400&card_height=220&border_radius=10&disable_animations=true&timezone=Asia/Ho_Chi_Minh&background=0d1117&border=3d444d&stroke=3d444d&ring=338ced&fire=e76624&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=f0f6fc&sideLabels=f0f6fc&dates=9198a1
+      - name: Commit the cards if they changed
+        run: |
+          git add assets
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update stats"
+          git push

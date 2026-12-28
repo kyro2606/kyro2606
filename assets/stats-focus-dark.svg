@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="Focus now">
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#9198a1;font-size:13px}.t{fill:#f0f6fc;font-size:16px;font-weight:600}.n{font-size:15px;font-variant-numeric:tabular-nums}</style>
+<rect x="0.5" y="0.5" width="399" height="219" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text class="t" x="20" y="32">Focus now</text>
+<text x="20" y="52">Commits per project, last 90 days</text>
+<text x="20" y="78"><tspan style="fill:#f0f6fc">wynn-brain</tspan> Python</text><text x="380" y="78" text-anchor="end">2,228</text><rect x="20" y="84" width="360" height="6" rx="3" fill="#262c36"/><rect x="20" y="84" width="360.0" height="6" rx="3" fill="#338ced"/>
+<text x="20" y="107"><tspan style="fill:#f0f6fc">clonesome</tspan> Rust</text><text x="380" y="107" text-anchor="end">1,889</text><rect x="20" y="113" width="360" height="6" rx="3" fill="#262c36"/><rect x="20" y="113" width="305.2" height="6" rx="3" fill="#338ced"/>
+<text x="20" y="136"><tspan style="fill:#f0f6fc">dimensionality-reduction-benchmark</tspan> Python</text><text x="380" y="136" text-anchor="end">58</text><rect x="20" y="142" width="360" height="6" rx="3" fill="#262c36"/><rect x="20" y="142" width="9.4" height="6" rx="3" fill="#338ced"/>
+<text x="20" y="165"><tspan style="fill:#f0f6fc">legal-text-aid-vn</tspan> Research</text><text x="380" y="165" text-anchor="end">15</text><rect x="20" y="171" width="360" height="6" rx="3" fill="#262c36"/><rect x="20" y="171" width="6.0" height="6" rx="3" fill="#338ced"/>
+<text x="20" y="194"><tspan style="fill:#f0f6fc">atsc-predictive-interface</tspan> Python</text><text x="380" y="194" text-anchor="end">14</text><rect x="20" y="200" width="360" height="6" rx="3" fill="#262c36"/><rect x="20" y="200" width="6.0" height="6" rx="3" fill="#338ced"/>
+</svg>

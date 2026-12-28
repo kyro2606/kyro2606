@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="Lines changed per month">
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#9198a1;font-size:13px}.t{fill:#f0f6fc;font-size:16px;font-weight:600}.n{font-size:15px;font-variant-numeric:tabular-nums}</style>
+<rect x="0.5" y="0.5" width="399" height="219" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text class="t" x="20" y="32">Lines changed per month</text>
+<text x="20" y="52">5 projects, commits over 10,000 lines left out</text>
+<text class="n" x="20" y="82">Dec 2026</text><text class="n" x="250" y="82" text-anchor="end" style="fill:#3fb950">+265,800</text><text class="n" x="380" y="82" text-anchor="end" style="fill:#f85149">−28,243</text>
+<text class="n" x="20" y="106">Nov 2026</text><text class="n" x="250" y="106" text-anchor="end" style="fill:#3fb950">+249,101</text><text class="n" x="380" y="106" text-anchor="end" style="fill:#f85149">−39,464</text>
+<text class="n" x="20" y="130">Oct 2026</text><text class="n" x="250" y="130" text-anchor="end" style="fill:#3fb950">+149,659</text><text class="n" x="380" y="130" text-anchor="end" style="fill:#f85149">−53,120</text>
+<text class="n" x="20" y="154">Sep 2026</text><text class="n" x="250" y="154" text-anchor="end" style="fill:#3fb950">+16,516</text><text class="n" x="380" y="154" text-anchor="end" style="fill:#f85149">−11,900</text>
+<text class="n" x="20" y="178">Aug 2026</text><text class="n" x="250" y="178" text-anchor="end" style="fill:#3fb950">+20,756</text><text class="n" x="380" y="178" text-anchor="end" style="fill:#f85149">−2,468</text>
+<text class="n" x="20" y="202">Jul 2026</text><text class="n" x="250" y="202" text-anchor="end" style="fill:#3fb950">+10,867</text><text class="n" x="380" y="202" text-anchor="end" style="fill:#f85149">−351</text>
+</svg>

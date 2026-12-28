@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="Contributions per week">
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#9198a1;font-size:13px}.t{fill:#f0f6fc;font-size:16px;font-weight:600}.n{font-size:15px;font-variant-numeric:tabular-nums}</style>
+<rect x="0.5" y="0.5" width="399" height="219" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<text class="t" x="20" y="32">Contributions per week</text>
+<text x="20" y="52">Last 26 weeks, current week still open</text>
+<line x1="56" x2="384" y1="188.0" y2="188.0" stroke="#474e57"/><text x="48" y="192.0" text-anchor="end">0</text>
+<line x1="56" x2="384" y1="160.0" y2="160.0" stroke="#262c36"/><text x="48" y="164.0" text-anchor="end">200</text>
+<line x1="56" x2="384" y1="132.0" y2="132.0" stroke="#262c36"/><text x="48" y="136.0" text-anchor="end">400</text>
+<line x1="56" x2="384" y1="104.0" y2="104.0" stroke="#262c36"/><text x="48" y="108.0" text-anchor="end">600</text>
+<line x1="56" x2="384" y1="76.0" y2="76.0" stroke="#262c36"/><text x="48" y="80.0" text-anchor="end">800</text>
+<text x="57.5" y="206">Jul</text>
+<path fill="#338ced" d="M82.7 188v-4.3q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v4.3z"/>
+<path fill="#338ced" d="M95.3 188v-0.0q0 -0.1 0.1 -0.1h9.3q0.1 0 0.1 0.1v0.0z"/>
+<path fill="#338ced" d="M108.0 188v-0.0q0 -0.4 0.4 -0.4h8.8q0.4 0 0.4 0.4v0.0z"/>
+<text x="108.0" y="206">Aug</text>
+<path fill="#338ced" d="M120.6 188v-3.3q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v3.3z"/>
+<path fill="#338ced" d="M133.2 188v-0.0q0 -0.3 0.3 -0.3h9.1q0.3 0 0.3 0.3v0.0z"/>
+<path fill="#338ced" d="M158.4 188v-0.0q0 -0.8 0.8 -0.8h7.9q0.8 0 0.8 0.8v0.0z"/>
+<path fill="#338ced" d="M171.0 188v-0.0q0 -0.1 0.1 -0.1h9.3q0.1 0 0.1 0.1v0.0z"/>
+<text x="171.0" y="206">Sep</text>
+<path fill="#338ced" d="M196.3 188v-0.0q0 -0.8 0.8 -0.8h7.9q0.8 0 0.8 0.8v0.0z"/>
+<path fill="#338ced" d="M208.9 188v-0.0q0 -1.1 1.1 -1.1h7.4q1.1 0 1.1 1.1v0.0z"/>
+<path fill="#338ced" d="M221.5 188v-5.8q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v5.8z"/>
+<text x="221.5" y="206">Oct</text>
+<path fill="#338ced" d="M234.1 188v-4.1q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v4.1z"/>
+<path fill="#338ced" d="M246.7 188v-41.7q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v41.7z"/>
+<path fill="#338ced" d="M259.3 188v-38.9q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v38.9z"/>
+<path fill="#338ced" d="M272.0 188v-80.0q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v80.0z"/>
+<text x="272.0" y="206">Nov</text>
+<path fill="#338ced" d="M284.6 188v-18.0q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v18.0z"/>
+<path fill="#338ced" d="M297.2 188v-33.7q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v33.7z"/>
+<path fill="#338ced" d="M309.8 188v-107.5q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v107.5z"/>
+<path fill="#338ced" d="M322.4 188v-55.2q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v55.2z"/>
+<path fill="#338ced" d="M335.0 188v-71.9q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v71.9z"/>
+<text x="335.0" y="206">Dec</text>
+<path fill="#338ced" d="M347.7 188v-34.1q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v34.1z"/>
+<path fill="#338ced" d="M360.3 188v-102.7q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v102.7z"/>
+<path fill="#338ced" d="M372.9 188v-10.3q0 -3.0 3.0 -3.0h3.6q3.0 0 3.0 3.0v10.3z"/>
+</svg>

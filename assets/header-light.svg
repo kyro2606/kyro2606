@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220" role="img" aria-label="Nguyễn Võ Bảo Nguyên, software engineer">
+<style>text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#59636e}.n{fill:#1f2328;font-size:46px;font-weight:700}.r{fill:#1f2328;font-size:28px;font-weight:600}.g{font-size:26px}</style>
+<rect x="0.5" y="0.5" width="839" height="219" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="36" y="40" width="56" height="6" rx="3" fill="#257de0"/>
+<text class="n" x="36" y="98">Nguyễn Võ Bảo Nguyên</text>
+<text class="r" x="36" y="144">Software Engineer</text>
+<text class="g" x="36" y="182">Heading toward AI full-stack</text>
+<g fill="none" stroke="#c2c9d1" stroke-width="3">
+<path d="M640 60L770 50M640 60L610 150M640 60L715 112M770 50L715 112M770 50L795 150M715 112L610 150M715 112L795 150M715 112L705 182M610 150L705 182M795 150L705 182"/>
+</g>
+<g stroke="#f6f8fa" stroke-width="4">
+<circle cx="640" cy="60" r="14" fill="#257de0"/>
+<circle cx="770" cy="50" r="12" fill="#6a4ce2"/>
+<circle cx="715" cy="112" r="20" fill="#257de0"/>
+<circle cx="610" cy="150" r="12" fill="#00b894"/>
+<circle cx="795" cy="150" r="14" fill="#f47230"/>
+<circle cx="705" cy="182" r="12" fill="#00b894"/>
+</g>
+</svg>
